@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon竞品报告"
+  short_description: "输入ASIN或竞品数据，生成亚马逊竞品分析报告（支持在线/离线）"
+  default_prompt: "为我分析这些亚马逊竞品并输出结构化报告，优先抓取数据；无法抓取时使用我提供的数据。"

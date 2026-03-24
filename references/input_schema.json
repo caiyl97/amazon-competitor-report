@@ -1,0 +1,27 @@
+{
+  "mode": "auto",
+  "asins": ["B0XXXX", "B0YYYY"],
+  "data": {
+    "B0XXXX": {
+      "title": "...",
+      "price": 29.99,
+      "rating": 4.3,
+      "review_count": 1234,
+      "bsr": 1800,
+      "category": "...",
+      "bullets": ["..."],
+      "description": "...",
+      "variants": [],
+      "image_urls": [],
+      "top_reviews": ["..."],
+      "seller": "...",
+      "brand": "..."
+    }
+  },
+  "requirements": {
+    "marketplace": "US",
+    "focus": ["price", "rating", "reviews", "positioning", "keywords"],
+    "language": "zh",
+    "fetcher": "playwright"
+  }
+}
